@@ -90,7 +90,7 @@ export default function HomePage() {
           </div>
         </Reveal>
 
-        <div className="mt-12 grid gap-12 sm:grid-cols-2">
+        <div className="mt-12 grid gap-x-8 gap-y-12 sm:grid-cols-3">
           {books.map((book, i) => (
             <Reveal key={book.slug} delay={i * 0.1}>
               <BookCard book={book} />

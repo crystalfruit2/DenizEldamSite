@@ -27,7 +27,10 @@ export const ui = {
     pages: { en: "pages", tr: "sayfa" } satisfies Localized<string>,
     buy: { en: "Buy", tr: "Satın al" } satisfies Localized<string>,
     coverAlt: { en: "cover", tr: "kapak" } satisfies Localized<string>,
-    onNotos: { en: "on Notos Kitap", tr: "Notos Kitap'ta" } satisfies Localized<string>,
+    writtenBy: { en: "Written by", tr: "Yazan:" } satisfies Localized<string>,
+    illustratedBy: { en: "Illustrated by", tr: "Resimleyen:" } satisfies Localized<string>,
+    lookInsideHeading: { en: "Take a Look Inside", tr: "Kitabın İçine Göz Atın" } satisfies Localized<string>,
+    lookInside: { en: "Look Inside", tr: "İçine göz at" } satisfies Localized<string>,
   },
   cv: {
     downloadLabel: { en: "Download CV (.docx)", tr: "CV'yi indir (.docx)" } satisfies Localized<string>,

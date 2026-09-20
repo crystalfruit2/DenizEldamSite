@@ -24,11 +24,18 @@ export const cvHeader = {
 };
 
 export const cvProfile: Localized<string> = {
-  en: "Turkish fiction writer and author of two short story collections published by Notos Kitap. Her fiction explores the hidden lives of families, the relationship between humans and the natural world, and the quiet ways in which guilt, memory, and folklore shape ordinary lives. She is currently working on her first novel, The Things We See.",
-  tr: "Notos Kitap tarafından yayımlanan iki öykü kitabının yazarı. Kurmacası; ailelerin gizli yaşamlarını, insan ile doğa arasındaki ilişkiyi ve suçluluğun, hafızanın ve folklorun sıradan hayatları nasıl sessizce şekillendirdiğini konu alıyor. Şu sıralar ilk romanı The Things We See üzerinde çalışıyor.",
+  en: "Deniz Eldam is a Turkish fiction writer and the author of two short story collections, Bunu Kimseye Anlatma and Gözlerin Karanlığa Alışınca, both published by Notos Kitap. Her first children's book, Alp Para Biriktiriyor, illustrated by Yusuf Tansu Özel, was published by Meraklı Tilki Kitaplığı in 2026. Her fiction explores the hidden lives of families, the relationship between human beings and the natural world, and the ways guilt, memory, and folklore quietly shape ordinary lives. She is currently working on her first novel, The Things We See.",
+  tr: "Deniz Eldam, Notos Kitap tarafından yayımlanan Bunu Kimseye Anlatma ve Gözlerin Karanlığa Alışınca adlı iki öykü kitabının yazarı. Yusuf Tansu Özel'in resimlediği ilk çocuk kitabı Alp Para Biriktiriyor, 2026'da Meraklı Tilki Kitaplığı tarafından yayımlandı. Kurmacası; ailelerin gizli yaşamlarını, insan ile doğa arasındaki ilişkiyi ve suçluluğun, hafızanın ve folklorun sıradan hayatları nasıl sessizce şekillendirdiğini konu alıyor. Şu sıralar ilk romanı The Things We See üzerinde çalışıyor.",
 };
 
 export const cvBooks: CvEntry[] = [
+  {
+    title: {
+      en: "Alp Para Biriktiriyor — Illustrated children's book, Meraklı Tilki Kitaplığı",
+      tr: "Alp Para Biriktiriyor — Resimli çocuk kitabı, Meraklı Tilki Kitaplığı",
+    },
+    date: "2026",
+  },
   {
     title: {
       en: "Gözlerin Karanlığa Alışınca — Short story collection, Notos Kitap",
@@ -97,12 +104,6 @@ export const cvCurrentProjects: CvEntry[] = [
     title: {
       en: "The Things We See — Literary novel in progress.",
       tr: "The Things We See — Yazım aşamasında bir roman.",
-    },
-  },
-  {
-    title: {
-      en: "Alp Para Biriktiriyor — Children's book (forthcoming).",
-      tr: "Alp Para Biriktiriyor — Çocuk kitabı (yakında).",
     },
   },
 ];
