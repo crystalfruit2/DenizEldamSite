@@ -48,3 +48,10 @@ body::before {
 ::selection {
   background: color-mix(in srgb, var(--accent) 18%, transparent);
 }
+
+/* Deliberate keyboard-focus mark for links: a thin square navy line, in keeping
+   with the site's hairlines (replaces the browser's rounded blue ring). */
+a:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 3px;
+}

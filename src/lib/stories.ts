@@ -4,6 +4,7 @@
 // Newest first. Titles stay as published; the blurb is bilingual.
 
 import type { Localized } from "./language-context";
+import type { StoryArtName } from "@/components/StoryArt";
 
 export type Story = {
   slug: string;
@@ -15,11 +16,14 @@ export type Story = {
   // Set when the story was written in another language than the edition.
   note?: Localized<string>;
   blurb: Localized<string>;
+  // Optional hairline artwork shown on the card (see StoryArt.tsx).
+  art?: StoryArtName;
 };
 
 export const stories: Story[] = [
   {
     slug: "uterus-dentata",
+    art: "crescent",
     title: "Uterus Dentata",
     publisher: "Rondanini Publishing · Beyond the Page",
     url: "https://rondanini.com/beyond-the-page/uterus-dentata",

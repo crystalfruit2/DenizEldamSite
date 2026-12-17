@@ -41,6 +41,7 @@ export const ui = {
     } satisfies Localized<string>,
     viewAll: { en: "View all →", tr: "Tümü →" } satisfies Localized<string>,
     read: { en: "Read the story", tr: "Öyküyü oku" } satisfies Localized<string>,
+    kind: { en: "short story", tr: "öykü" } satisfies Localized<string>,
     newTab: { en: "opens in a new tab", tr: "yeni sekmede açılır" } satisfies Localized<string>,
   },
   cv: {
