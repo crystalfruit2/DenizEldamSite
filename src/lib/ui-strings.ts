@@ -9,6 +9,7 @@ export const ui = {
   nav: {
     home: { en: "Home", tr: "Ana Sayfa" } satisfies Localized<string>,
     books: { en: "Books", tr: "Kitaplar" } satisfies Localized<string>,
+    stories: { en: "Stories", tr: "Öyküler" } satisfies Localized<string>,
     media: { en: "Media", tr: "Medya" } satisfies Localized<string>,
     cv: { en: "CV", tr: "Özgeçmiş" } satisfies Localized<string>,
   },
@@ -31,6 +32,16 @@ export const ui = {
     illustratedBy: { en: "Illustrated by", tr: "Resimleyen:" } satisfies Localized<string>,
     lookInsideHeading: { en: "Take a Look Inside", tr: "Kitabın İçine Göz Atın" } satisfies Localized<string>,
     lookInside: { en: "Look Inside", tr: "İçine göz at" } satisfies Localized<string>,
+  },
+  stories: {
+    heading: { en: "Read Online", tr: "Çevrimiçi Oku" } satisfies Localized<string>,
+    intro: {
+      en: "Short stories you can read online, published elsewhere.",
+      tr: "Başka yerlerde yayımlanmış, çevrimiçi okunabilen öyküler.",
+    } satisfies Localized<string>,
+    viewAll: { en: "View all →", tr: "Tümü →" } satisfies Localized<string>,
+    read: { en: "Read the story", tr: "Öyküyü oku" } satisfies Localized<string>,
+    newTab: { en: "opens in a new tab", tr: "yeni sekmede açılır" } satisfies Localized<string>,
   },
   cv: {
     downloadLabel: { en: "Download CV (.docx)", tr: "CV'yi indir (.docx)" } satisfies Localized<string>,

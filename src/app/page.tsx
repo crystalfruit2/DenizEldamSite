@@ -4,10 +4,12 @@ import Link from "next/link";
 import { bio } from "@/lib/site";
 import { books } from "@/lib/books";
 import { media } from "@/lib/media";
+import { stories } from "@/lib/stories";
 import { useLanguage } from "@/lib/language-context";
 import { ui } from "@/lib/ui-strings";
 import BookCard from "@/components/BookCard";
 import VideoCard from "@/components/VideoCard";
+import StoryCard from "@/components/StoryCard";
 import Hero from "@/components/Hero";
 import Reveal from "@/components/Reveal";
 import DictionarySpine from "@/components/DictionarySpine";
@@ -94,6 +96,32 @@ export default function HomePage() {
           {books.map((book, i) => (
             <Reveal key={book.slug} delay={i * 0.1}>
               <BookCard book={book} />
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
+      {/* Short stories readable online (published elsewhere — we link out) */}
+      <SectionDivider />
+      <section className="py-20">
+        <Reveal>
+          <div className="flex items-baseline justify-between">
+            <h2 className="font-serif text-sm uppercase tracking-[0.25em] text-muted">
+              {ui.stories.heading[language]}
+            </h2>
+            <Link
+              href="/oykuler"
+              className="text-sm text-muted transition-colors hover:text-accent"
+            >
+              {ui.stories.viewAll[language]}
+            </Link>
+          </div>
+        </Reveal>
+
+        <div className="mt-12 space-y-10">
+          {stories.map((story, i) => (
+            <Reveal key={story.slug} delay={i * 0.1}>
+              <StoryCard story={story} />
             </Reveal>
           ))}
         </div>

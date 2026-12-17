@@ -13,6 +13,7 @@ export default function SiteHeader() {
   const nav = [
     { href: "/", label: ui.nav.home[language] },
     { href: "/kitaplar", label: ui.nav.books[language] },
+    { href: "/oykuler", label: ui.nav.stories[language] },
     { href: "/medya", label: ui.nav.media[language] },
     { href: "/cv", label: ui.nav.cv[language] },
   ];
@@ -28,14 +29,14 @@ export default function SiteHeader() {
           Deniz Eldam
         </Link>
 
-        {/* Desktop nav — hidden below sm, where it gets cramped with 4 links + switcher. */}
-        <div className="hidden items-center gap-8 sm:flex">
-          <nav className="flex gap-8 text-sm">
+        {/* Desktop nav — hidden below sm, where it gets cramped with 5 links + switcher. */}
+        <div className="hidden items-center gap-6 sm:flex md:gap-8">
+          <nav className="flex gap-6 text-sm md:gap-8">
             {nav.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
-                className="relative text-muted transition-colors after:absolute after:-bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-accent after:transition-transform after:duration-300 hover:text-accent hover:after:scale-x-100"
+                className="relative whitespace-nowrap text-muted transition-colors after:absolute after:-bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-accent after:transition-transform after:duration-300 hover:text-accent hover:after:scale-x-100"
               >
                 {item.label}
               </Link>
